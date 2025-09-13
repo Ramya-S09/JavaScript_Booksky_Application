@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Booksky</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="navbar">
+         <h1>Booksky</h1>
+    </div>
+    <div class="container">
+        <div class="book-container">
+            <h2>Rich Dad poor Dad</h2>
+            <h4>Robert</h4>
+            <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Recusandae id dolores at placeat repellat vero, sit magnam ea laborum deleniti neque quas vel sed odit molestiae? Repudiandae ducimus harum consequuntur!</p>
+            <button onclick="deletebook(event)">Delete</button>
+        </div>
+    </div>
+    <div id="po" class="popup-overlay">
+
+    </div>
+    <div id=" pb" class="popup-box">
+        <h1>Add Book</h1>
+        <form>
+            <br>
+        <input type="text" id="ib" placeholder="Book title" /><br><br>
+        <input type="text" id="ia" placeholder="Book-Author"/><br><br>
+        <textarea placeholder="Short Description" id="des"></textarea>
+        <br>
+        <br>
+        <button id="add">Add</button>
+        <button id="can">Cancel</button>
+        </form>
+    </div>
+    <button id="ab" class="add-button">+</button>
+    <script src="index.js"></script>
+</body>
+</html>
